@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>420</width><height>300</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Station météo - B08</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QLabel" name="labelTemperature">
+      <property name="font">
+       <font><pointsize>28</pointsize><bold>true</bold></font>
+      </property>
+      <property name="text"><string>-- °C</string></property>
+      <property name="alignment"><set>Qt::AlignCenter</set></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="labelTension">
+      <property name="text"><string>Tension : -- V</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="labelMesure">
+      <property name="text"><string>Mesure n° 0</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="labelEtat">
+      <property name="text"><string>Cliquez sur Démarrer</string></property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="labelBDD">
+      <property name="text"><string>Base de données : non connectée</string></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="layoutBoutons">
+      <item>
+       <widget class="QPushButton" name="boutonDemarrer">
+        <property name="text"><string>Démarrer</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="boutonArreter">
+        <property name="text"><string>Arrêter</string></property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
