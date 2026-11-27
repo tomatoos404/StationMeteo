@@ -1,0 +1,13 @@
+config.ini
+
+build*/
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.pro.user
+*.pro.user.*
+Makefile*
+.qmake.stash
+.qtcreator/
